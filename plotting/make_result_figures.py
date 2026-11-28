@@ -21,7 +21,7 @@ FIGS.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update({
     'font.family': 'sans-serif',
-    'font.sans-serif': ['Microsoft YaHei', 'SimHei', 'DejaVu Sans'],
+    'font.sans-serif': ['Microsoft YaHei', 'SimHei', 'PingFang SC', 'Songti SC', 'Noto Sans CJK SC', 'DejaVu Sans'],
     'font.size': 9.5,
     'mathtext.fontset': 'stix',
     'mathtext.default': 'regular',
@@ -32,6 +32,7 @@ plt.rcParams.update({
     'axes.titlesize': 10.5,
     'legend.fontsize': 8.5,
     'savefig.dpi': 300,
+    'pdf.fonttype': 42,
     'figure.facecolor': 'white',
     'axes.facecolor': 'white',
 })

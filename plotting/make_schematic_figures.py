@@ -29,7 +29,7 @@ import exp2_cross_flux_roe as roe_mod
 # Zero-warning CJK + STIX scientific typography
 plt.rcParams.update({
     'font.family': 'sans-serif',
-    'font.sans-serif': ['Microsoft YaHei', 'SimHei', 'DejaVu Sans'],
+    'font.sans-serif': ['Microsoft YaHei', 'SimHei', 'PingFang SC', 'Songti SC', 'Noto Sans CJK SC', 'DejaVu Sans'],
     'mathtext.fontset': 'stix',
     'mathtext.default': 'regular',
     'axes.unicode_minus': False,
