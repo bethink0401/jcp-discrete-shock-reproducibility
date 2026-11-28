@@ -1,0 +1,48 @@
+{
+  "status": "algebra_and_solver_component_checks_passed",
+  "euler_or_shock_data_used": false,
+  "performance_benchmark_run": false,
+  "quadrature_equivalence": [
+    {
+      "q": 0.05,
+      "relative_to_32_point_quadrature": 0.0,
+      "absolute_to_resolvent_difference": 0.0
+    },
+    {
+      "q": 0.075,
+      "relative_to_32_point_quadrature": 1.4236688581274518e-16,
+      "absolute_to_resolvent_difference": 5.300389759964256e-16
+    },
+    {
+      "q": 0.175,
+      "relative_to_32_point_quadrature": 1.7111114952015573e-16,
+      "absolute_to_resolvent_difference": 1.6365348541700846e-16
+    },
+    {
+      "q": 0.396,
+      "relative_to_32_point_quadrature": 0.0,
+      "absolute_to_resolvent_difference": 4.681568408891057e-16
+    }
+  ],
+  "synthetic_full_block_checks": [
+    {
+      "delta": 0.2,
+      "direct_shift": 2.413208433083014e-08,
+      "predicted_shift": 2.432190776131531e-08,
+      "relative_error": 0.00786601886032111
+    },
+    {
+      "delta": 0.1,
+      "direct_shift": 3.7928371554585283e-10,
+      "predicted_shift": 3.800298087705517e-10,
+      "relative_error": 0.001967111146928927
+    },
+    {
+      "delta": 0.05,
+      "direct_shift": 5.935918423460862e-12,
+      "predicted_shift": 5.93796576203987e-12,
+      "relative_error": 0.00034490679166285064
+    }
+  ],
+  "sensitivity_parameter_difference_relative_error": 3.2386135913590595e-05
+}

@@ -1,0 +1,40 @@
+{
+  "problem": "Maximize q from a fixed discrete set subject to a modal growth-increment budget; no stabilization claim.",
+  "q_candidates": [
+    0.0,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.3,
+    0.325,
+    0.35,
+    0.375,
+    0.396
+  ],
+  "Mach": [
+    6,
+    10
+  ],
+  "Nx": 128,
+  "Ny": 32,
+  "ell": 15,
+  "dx": 0.0078125,
+  "dy": 0.03125,
+  "budgets": [
+    2.5e-07,
+    5e-07,
+    1e-06
+  ],
+  "prediction": "delta^6 integral_0^q Re chi6(s) ds",
+  "rule": "largest q with predicted increment <= budget, no safety factor, no refit",
+  "success": "selected q is feasible and equals largest directly verified feasible candidate",
+  "limitations": "Existing q=.396 results and asymptotic behavior were known. This is a new frozen decision rule, not an externally preregistered or historically blind experiment. Budget values are illustrative design tolerances, not physical thresholds."
+}

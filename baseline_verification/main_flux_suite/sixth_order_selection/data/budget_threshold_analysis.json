@@ -1,0 +1,194 @@
+[
+  {
+    "M": 6,
+    "budget_interval": [
+      0,
+      1e-06
+    ],
+    "agreement_fraction": 0.9172626802868418,
+    "unsafe_fraction": 0.0,
+    "thresholds": [
+      {
+        "q": 0.0,
+        "actual_threshold": 0.0,
+        "predicted_threshold": 0.0
+      },
+      {
+        "q": 0.025,
+        "actual_threshold": 6.202574809321959e-08,
+        "predicted_threshold": 6.270953852575554e-08
+      },
+      {
+        "q": 0.05,
+        "actual_threshold": 1.2459233289519034e-07,
+        "predicted_threshold": 1.2596521693354253e-07
+      },
+      {
+        "q": 0.075,
+        "actual_threshold": 1.8769815923747046e-07,
+        "predicted_threshold": 1.897583227308041e-07
+      },
+      {
+        "q": 0.1,
+        "actual_threshold": 2.513299683926107e-07,
+        "predicted_threshold": 2.540800368693828e-07
+      },
+      {
+        "q": 0.125,
+        "actual_threshold": 3.154823140505414e-07,
+        "predicted_threshold": 3.189214530087609e-07
+      },
+      {
+        "q": 0.15,
+        "actual_threshold": 3.801431489591778e-07,
+        "predicted_threshold": 3.8427359527788346e-07
+      },
+      {
+        "q": 0.175,
+        "actual_threshold": 4.453062274478725e-07,
+        "predicted_threshold": 4.5012743464251465e-07
+      },
+      {
+        "q": 0.2,
+        "actual_threshold": 5.109619358734108e-07,
+        "predicted_threshold": 5.164739039773422e-07
+      },
+      {
+        "q": 0.225,
+        "actual_threshold": 5.770980955333016e-07,
+        "predicted_threshold": 5.833039119349273e-07
+      },
+      {
+        "q": 0.25,
+        "actual_threshold": 6.437111572665799e-07,
+        "predicted_threshold": 6.5060835569697e-07
+      },
+      {
+        "q": 0.275,
+        "actual_threshold": 7.107892336932764e-07,
+        "predicted_threshold": 7.183781326872615e-07
+      },
+      {
+        "q": 0.3,
+        "actual_threshold": 7.783233009206469e-07,
+        "predicted_threshold": 7.866041513200311e-07
+      },
+      {
+        "q": 0.325,
+        "actual_threshold": 8.463049816498369e-07,
+        "predicted_threshold": 8.552773408521601e-07
+      },
+      {
+        "q": 0.35,
+        "actual_threshold": 9.147232056250232e-07,
+        "predicted_threshold": 9.243886604028743e-07
+      },
+      {
+        "q": 0.375,
+        "actual_threshold": 9.835720327089348e-07,
+        "predicted_threshold": 9.93929107200041e-07
+      },
+      {
+        "q": 0.396,
+        "actual_threshold": 1.0417319558087001e-06,
+        "predicted_threshold": 1.0526681576561809e-06
+      }
+    ]
+  },
+  {
+    "M": 10,
+    "budget_interval": [
+      0,
+      1e-06
+    ],
+    "agreement_fraction": 0.9541191203839505,
+    "unsafe_fraction": 0.0,
+    "thresholds": [
+      {
+        "q": 0.0,
+        "actual_threshold": 0.0,
+        "predicted_threshold": 0.0
+      },
+      {
+        "q": 0.025,
+        "actual_threshold": 9.743254025806891e-08,
+        "predicted_threshold": 9.845189145573294e-08
+      },
+      {
+        "q": 0.05,
+        "actual_threshold": 1.9555958630235182e-07,
+        "predicted_threshold": 1.9759597712319482e-07
+      },
+      {
+        "q": 0.075,
+        "actual_threshold": 2.943601629112891e-07,
+        "predicted_threshold": 2.974188055412623e-07
+      },
+      {
+        "q": 0.1,
+        "actual_threshold": 3.938310655371424e-07,
+        "predicted_threshold": 3.9790685613954235e-07
+      },
+      {
+        "q": 0.125,
+        "actual_threshold": 4.939452082908247e-07,
+        "predicted_threshold": 4.990465647739366e-07
+      },
+      {
+        "q": 0.15,
+        "actual_threshold": 5.947068260070409e-07,
+        "predicted_threshold": 6.008243469800611e-07
+      },
+      {
+        "q": 0.175,
+        "actual_threshold": 6.960867793281977e-07,
+        "predicted_threshold": 7.032266191268094e-07
+      },
+      {
+        "q": 0.2,
+        "actual_threshold": 7.980837395393792e-07,
+        "predicted_threshold": 8.062398176375055e-07
+      },
+      {
+        "q": 0.225,
+        "actual_threshold": 9.006745074202627e-07,
+        "predicted_threshold": 9.098504164325619e-07
+      },
+      {
+        "q": 0.25,
+        "actual_threshold": 1.0038526667699443e-06,
+        "predicted_threshold": 1.0140449427351362e-06
+      },
+      {
+        "q": 0.275,
+        "actual_threshold": 1.107602180638878e-06,
+        "predicted_threshold": 1.1188099913699632e-06
+      },
+      {
+        "q": 0.3,
+        "actual_threshold": 1.21190727497833e-06,
+        "predicted_threshold": 1.2241322376751247e-06
+      },
+      {
+        "q": 0.325,
+        "actual_threshold": 1.3167591106366672e-06,
+        "predicted_threshold": 1.3299984491370097e-06
+      },
+      {
+        "q": 0.35,
+        "actual_threshold": 1.4221463544572543e-06,
+        "predicted_threshold": 1.4363954958499956e-06
+      },
+      {
+        "q": 0.375,
+        "actual_threshold": 1.5280514205073814e-06,
+        "predicted_threshold": 1.5433103598943689e-06
+      },
+      {
+        "q": 0.396,
+        "actual_threshold": 1.6174031074456252e-06,
+        "predicted_threshold": 1.6335095755891116e-06
+      }
+    ]
+  }
+]

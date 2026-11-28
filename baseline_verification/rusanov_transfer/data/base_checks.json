@@ -1,0 +1,28 @@
+[
+  {
+    "M": 6,
+    "Nx": 64,
+    "nfev": 6,
+    "status": 1,
+    "message": "`gtol` termination condition is satisfied.",
+    "normalized_flux_residual": 3.473918083589751e-13,
+    "raw_residual": 1.8571881810203195e-09,
+    "mass_constraint_error": 0.0,
+    "min_density": 1.0,
+    "min_pressure": 0.9999999999999998,
+    "provenance": "New standard Rusanov solve from Rankine-Hugoniot/tanh initialization; phase is total density; fixed inflow/copy outflow."
+  },
+  {
+    "M": 10,
+    "Nx": 64,
+    "nfev": 8,
+    "status": 1,
+    "message": "`gtol` termination condition is satisfied.",
+    "normalized_flux_residual": 1.0461607939276369e-13,
+    "raw_residual": 2.321030478924513e-09,
+    "mass_constraint_error": 0.0,
+    "min_density": 0.9999999999999999,
+    "min_pressure": 0.9999999999999941,
+    "provenance": "New standard Rusanov solve from Rankine-Hugoniot/tanh initialization; phase is total density; fixed inflow/copy outflow."
+  }
+]

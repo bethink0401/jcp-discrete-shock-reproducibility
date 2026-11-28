@@ -1,0 +1,16 @@
+[
+  {
+    "Mach": 6,
+    "B_relative": 2.3172241881774117e-15,
+    "chi_relative": 2.1255821671528612e-14,
+    "resolvent_identity_relative": 4.472913868889897e-15,
+    "sensitivity_identity_relative": 1.2354587142085523e-11
+  },
+  {
+    "Mach": 10,
+    "B_relative": 3.5799724445187144e-15,
+    "chi_relative": 6.59594721408205e-15,
+    "resolvent_identity_relative": 2.7779492262363345e-14,
+    "sensitivity_identity_relative": 4.875709124087001e-11
+  }
+]

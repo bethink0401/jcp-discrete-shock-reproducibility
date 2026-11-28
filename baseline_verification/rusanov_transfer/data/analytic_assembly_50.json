@@ -1,0 +1,12 @@
+[
+  {
+    "M": 6,
+    "normal_jacobian_relative_difference": 1.36693569182686e-16,
+    "channel_relative_difference": 1.6309523437107098e-16
+  },
+  {
+    "M": 10,
+    "normal_jacobian_relative_difference": 1.4353399750727175e-16,
+    "channel_relative_difference": 1.9836015334669102e-16
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "finest_samples": [
+    {
+      "M": 6,
+      "template": "nearest",
+      "Ny": 512,
+      "predicted_power": 2,
+      "observed_growth_order": 1.9853424128236385,
+      "observed_growth_error_order": 2.0173476536954933,
+      "growth_sensitivity": 0.0009559424130321294,
+      "complex_error_percent": 0.24366167571059044,
+      "growth_error_percent": 0.33611120246543513
+    },
+    {
+      "M": 6,
+      "template": "wide",
+      "Ny": 512,
+      "predicted_power": 6,
+      "observed_growth_order": 6.001049729259963,
+      "observed_growth_error_order": 1.9990524689986233,
+      "growth_sensitivity": 1.3599220540075001e-12,
+      "complex_error_percent": 0.0073066204033118524,
+      "growth_error_percent": 0.024260430299931822
+    },
+    {
+      "M": 10,
+      "template": "nearest",
+      "Ny": 512,
+      "predicted_power": 2,
+      "observed_growth_order": 2.041766343428114,
+      "observed_growth_error_order": 1.8953037107699617,
+      "growth_sensitivity": 5.751952895785663e-05,
+      "complex_error_percent": 0.13387520056623312,
+      "growth_error_percent": 1.038194866736396
+    },
+    {
+      "M": 10,
+      "template": "wide",
+      "Ny": 512,
+      "predicted_power": 6,
+      "observed_growth_order": 6.018634949748282,
+      "observed_growth_error_order": 1.9813673184983691,
+      "growth_sensitivity": 8.10379942879797e-14,
+      "complex_error_percent": 0.005433753185618077,
+      "growth_error_percent": 0.43335057824581613
+    }
+  ],
+  "precision_agreement": [
+    {
+      "M": 6,
+      "template": "nearest",
+      "Ny": 512,
+      "relative_complex_difference": "1.58858616953930327740353364755107368524909047660611403909203497464606696959744830627184167e-39",
+      "relative_growth_difference": "4.09393500911015143289516794534274844446644928412028357688563396587830998416189100623195749e-39"
+    },
+    {
+      "M": 6,
+      "template": "wide",
+      "Ny": 512,
+      "relative_complex_difference": "3.79922829000147645653054319306629041190621629802761859377558250582819232600994185481262188e-35",
+      "relative_growth_difference": "1.10352943378563814078922205898625071796978428069162987035133087563187483044337392738976695e-34"
+    },
+    {
+      "M": 10,
+      "template": "nearest",
+      "Ny": 512,
+      "relative_complex_difference": "1.42384884389476700636686051221204922136389745471486647314081123758555985784636314468525031e-38",
+      "relative_growth_difference": "8.26508709831830738831328246562694476561251334446828934856896993974635382380921634070361717e-38"
+    },
+    {
+      "M": 10,
+      "template": "wide",
+      "Ny": 512,
+      "relative_complex_difference": "5.80571219317262403760212461115997529041405970559510889845618796150903837814510952535443097e-35",
+      "relative_growth_difference": "4.43102542924873097221815801888732271437244535125108176236600585651403346802978386006612849e-33"
+    }
+  ],
+  "branch_min_gap": 31.34404090503919,
+  "branch_min_overlap": 0.9989117352624112,
+  "branch_max_reverse_difference": 0.0,
+  "residual_directional_error_at_1e_7": 7.059754804595525e-08,
+  "maximum_common_base_difference": 0.0,
+  "max_eigen_residual_50": 9.773525728046627e-39,
+  "parameter_difference_max_complex_at_smallest_h": 1.8882985540938378e-09,
+  "parameter_difference_max_growth_at_smallest_h": 1.7188466250155473e-07,
+  "initial_samples": 12,
+  "final_samples": 20,
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.4.1"
+  }
+}
+PDF /workspace/scratch/367e83848f20/output/rusanov_endpoint_transfer/Rusanov_Endpoint_Transfer_Report.pdf

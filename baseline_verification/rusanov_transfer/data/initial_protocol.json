@@ -1,0 +1,46 @@
+{
+  "Mach": [
+    6,
+    10
+  ],
+  "Nx": 64,
+  "dy": 0.03125,
+  "Ny": [
+    32,
+    64,
+    128
+  ],
+  "ell_rule": "Ny/2-1",
+  "q0": 0.001,
+  "templates": {
+    "nearest": [
+      1.0
+    ],
+    "wide": [
+      0.5,
+      0.25
+    ]
+  },
+  "target": "Rightmost endpoint compression eigenvalue; conjugate-pair tie favors positive imaginary part. Continue this branch, not independently rightmost at each wave number.",
+  "intervention": "Only normal extra shear flux -q/2 alpha_x pbar t_s t_s^T [W]; no transverse parameter term.",
+  "predicted_powers": {
+    "nearest": 2,
+    "wide": 6
+  },
+  "coefficient_ratio": "chi6=chi2/16",
+  "scope": "New independent implementation of the manuscript standard Rusanov definitions; original independent source/base was not supplied. Wide case is a Rusanov-based modified central stencil, not unmodified standard Rusanov.",
+  "fixed_inputs": "Existing manuscript and research-flux results were known. This protocol is saved before this experiment finite-wave-number validation; it is not external preregistration.",
+  "optional_finite_shift": {
+    "q_from": 0.0,
+    "q_to": 0.01,
+    "Ny": 32,
+    "quadrature_orders": [
+      4,
+      8
+    ]
+  },
+  "base_sha256": {
+    "6": "acfa432dbb8f3aa6690b78d1f1a24bd2fd8a06add43be89973d9b056ae74645b",
+    "10": "3e901a1a7b3fae5c4a053552d02988b808aa6d2d419dfc62d589791bd52d9874"
+  }
+}
